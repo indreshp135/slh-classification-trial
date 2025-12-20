@@ -124,6 +124,14 @@ def transcript_to_dict(transcript: CourseTranscript) -> Dict[str, Any]:
         ]
     }
 
+def count_student_messages(transcript: CourseTranscript) -> int:
+    """Count total number of messages sent by students."""
+    count = 0
+    for session in transcript.sessions:
+        for question in session.questions:
+            count += sum(1 for msg in question.messages if msg.sender == 'Student')
+    return count
+
 # Example usage
 if __name__ == "__main__":
     # Parse the transcript
@@ -148,3 +156,6 @@ if __name__ == "__main__":
         
         for i, question in enumerate(session.questions, 1):
             print(f"  Question {i}: {len(question.messages)} messages")
+            
+    print(f"\nTotal student messages: {count_student_messages(transcript)}")
+            

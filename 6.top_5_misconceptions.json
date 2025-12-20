@@ -1,0 +1,69 @@
+{
+  "top_5_misconceptions": [
+    {
+      "rank": 1,
+      "cluster_id": 9,
+      "topic_label": "Understanding Genetic Ratios and Probability",
+      "description": "Students struggle to calculate genetic ratios and understand how to derive them from genetic crosses, often confusing the results with other calculations or phenomena.",
+      "significance": "Misunderstanding genetic ratios can lead to incorrect predictions and hinder comprehension of fundamental principles in genetics, affecting students' overall grasp of inheritance patterns.",
+      "sample_messages": [
+        "For A, does he have kleingelter",
+        "4/9 - tall purple,2 2/9 tall white, 2/9 short purple, 1/9 short white?",
+        "how are there 16 possible combos"
+      ]
+    },
+    {
+      "rank": 2,
+      "cluster_id": 18,
+      "topic_label": "Dominance and Recessiveness of Alleles",
+      "description": "Students often misinterpret which traits are dominant or recessive and how this affects phenotypic expression in offspring, leading to confusion in predicting traits.",
+      "significance": "A solid understanding of dominance and recessiveness is crucial for comprehending inheritance patterns and genetic prediction, making this a vital concept for students.",
+      "sample_messages": [
+        "color mutation recessive?",
+        "dominant",
+        "how do i know if a mutant is dominant or recessive"
+      ]
+    },
+    {
+      "rank": 3,
+      "cluster_id": 5,
+      "topic_label": "Understanding Gametes and Meiosis",
+      "description": "Misconceptions about gamete formation, including the number of different possible gametes and the concept of independent assortment, lead to confusion regarding meiosis and genetic variability.",
+      "significance": "Clarifying how gametes are formed is essential for understanding sexual reproduction, genetic diversity, and foundational genetics concepts.",
+      "sample_messages": [
+        "is it 2^n for number of different gametes from F1 hybrid",
+        "isn't independent assortment no recombination? wouldn't that make the nubmer of gametes psosible only 2?",
+        "wait what is a gamete?"
+      ]
+    },
+    {
+      "rank": 4,
+      "cluster_id": 7,
+      "topic_label": "Understanding Meiosis Process",
+      "description": "Students confuse aspects of meiosis, particularly in separating homologous chromosomes and sister chromatids, which affects their understanding of gamete formation and genetic variation.",
+      "significance": "Misunderstanding meiosis can lead to broader misconceptions about genetic inheritance and may cause difficulties in understanding related topics like genetic disorders and chromosome abnormalities.",
+      "sample_messages": [
+        "it most likely occured in meiosis 2, where 2 X chromosomes were seperated into teh same germ cell",
+        "crossing over in meiosis?",
+        "why does mitosis end with 46 and meiosis II ends with 23"
+      ]
+    },
+    {
+      "rank": 5,
+      "cluster_id": 12,
+      "topic_label": "Sex Linkage and X-inactivation",
+      "description": "Students often express confusion regarding sex-linked traits, particularly in relation to X-inactivation and inheritance patterns of traits linked to the sex chromosomes.",
+      "significance": "Understanding sex linkage is crucial for grasping complex inheritance patterns, especially those involving X-linked traits, and preventing misconceptions about how traits are passed through generations.",
+      "sample_messages": [
+        "because son inherit the X from the mother, not the father",
+        "wait always? Through recombination and having twins can't one female twin end up with mutation and the other not",
+        "does nondisjunction occur more often in female"
+      ]
+    }
+  ],
+  "api_usage": {
+    "input_tokens": 3874,
+    "output_tokens": 649,
+    "total_tokens": 4523
+  }
+}

@@ -1,0 +1,339 @@
+COMMON QUESTIONS AND MISCONCEPTIONS BY CLUSTER
+================================================================================
+
+Cluster 0 (176 messages)
+--------------------------------------------------------------------------------
+1. I do not understand what question D is asking.
+2. What do you mean by 'test the goodness of fit'? I stated that we fail to reject the null hypothesis because the chi-square value of 2.332 is less than the critical value of 7.82 at p=0.05 for three degrees of freedom.
+3. The student misunderstands the definition of a monohybrid cross, implying that it only tracks one allele.
+4. The degrees of freedom is only 1, correct?
+5. We fail to reject the null hypothesis.
+6. I thought we were talking about cross 2.
+7. 'BB'.
+8. The student inaccurately labels the phases of the provided diagrams.
+9. The student inaccurately describes the diagrams and incorrectly labels some as mitosis.
+10. I don’t understand how to complete any part of this assignment.
+
+
+Cluster 1 (138 messages)
+--------------------------------------------------------------------------------
+1. I calculated the dominant phenotype offspring as 1/4 times 120 equals 30.
+2. The student mistakenly believes that the probability of F2 progeny being true-breeding for the first cross is 1/9.
+3. Is it accurate to say that 1/8 of the offspring are expected to express the dominant phenotype for all four genes?
+4. Are 1/4 of the offspring expected to express only one recessive phenotype, including progeny for any of the four loci?
+5. The expected value for the phenotype that is tall and purple should be 1800 according to the 9:3:3:1 ratio.
+6. For the calculation of dominant phenotypes, it should be 9/16.
+7. I meant to say that the fraction of the offspring is 1/4, but I made an error in my explanation using just /4.
+8. In this situation, the expected ratio of phenotypes should be 3:1 for black flowers to red flowers, along with a 1:2:1 ratio for the genotypes BB, Bb, and bb.
+9. The total chi-square value is 2.34, and the degrees of freedom for this test should be calculated based on the number of phenotypic classes.
+10. If both traits are dominant, does that mean 9/16?
+
+
+Cluster 2 (177 messages)
+--------------------------------------------------------------------------------
+1. Is a gene considered the same as chromosomes?
+2. I think that the chromosome number doubles.
+3. The student's answer is 92 chromosomes because humans have sister chromatids.
+4. In the G2 phase, there will be 46 chromosomes and 92 chromatids.
+5. Sister chromatids are considered one chromosome because sister chromatids are copies of the same DNA.
+6. After separation, there are still 46 chromosomes, but each chromosome now has a single chromatid.
+7. For part c, there are 23 pairs, with one chromosome from the mother and one from the father.
+8. The number of chromatids is double the number of chromosomes because each chromosome consists of two sister chromatids.
+9. Counting chromosomes and chromatids as the same thing is incorrect.
+10. In diploid organisms, the haploid number (n) has one chromatid, while the diploid number (2n) has two chromatids.
+
+
+Cluster 3 (111 messages)
+--------------------------------------------------------------------------------
+1. The student is confused about whether the X allele for black is active and then turns off, allowing orange to be expressed, or if the process is the other way around.
+2. I am not too sure about the explanation regarding X-inactivation and its effects on coat color.
+3. So, Ginger’s genotype is XO.
+4. If a daughter had a colorblind child, that would confirm the mother is a carrier.
+5. Cali must have inherited a recessive allele (r) from one of her parents and a dominant allele (R) from the other parent for the red melanin gene.
+6. The timing of X-inactivation that creates differences in vision likely occurs early, not late.
+7. The alleles for her genotype for colorblindness are $X^{CB}X^{cb}$, which includes both a normal and a recessive allele.
+8. The answer is early X-inactivation because if X-inactivation occurs at an earlier developmental stage, larger patches of a specific X-linked allele can form, increasing the likelihood of colorblindness in one eye.
+9. So, even when small patches are present in the eyes, the normal color vision cells dominate? In this context, my initial explanation was correct regarding the absence of early X-inactivation leading to smaller patches.
+10. For part A, I believe it is incorrect because regardless of whether the mother is homozygous dominant or heterozygous, there is a 50% chance for both sons and daughters to have normal color vision.
+
+
+Cluster 4 (244 messages)
+--------------------------------------------------------------------------------
+1. The student is misunderstanding the concept of loci, implying that they believe there might be situations where multiple genes could share a locus.
+2. The student is misunderstanding the concept of true breeding, incorrectly indicating that true breeding cannot occur if the F1 hybrid is heterozygous.
+3. The student incorrectly interprets the question about true breeding as asking for the probability of at least one offspring being homozygous.
+4. The student incorrectly concludes Rex's genotype without sufficient evidence from the information given.
+5. The student misinterprets the inheritance patterns, incorrectly asserting that both must be carriers based on the offspring's traits without confirming their genotypes.
+6. The student erroneously assigns potential genotypes to Molly's parents based on their own assumptions of dominance.
+7. The student misunderstands the inheritance pattern, incorrectly stating that Molly's mother must be a carrier without sufficient evidence.
+8. The student's premise about true breeding misidentity indicates a lack of understanding regarding the true breeding concept.
+9. The student misinterprets Holly's probability for traits without establishing evidence from the genotypes.
+10. The student incorrectly concludes that the mutant trait is dominant based solely on the phenotype of the hybrid.
+
+
+Cluster 5 (85 messages)
+--------------------------------------------------------------------------------
+1. I do not know where to start with the problem about the petunia mutation.
+2. The reasoning behind naming the gene locus after the mutant phenotype is that it presents a novel trait that is intriguing for further research.
+3. The reason for naming after the mutant phenotype is that the mutant alleles are dominant, making it simpler to identify.
+4. I am not sure about what recombination involves in these processes.
+5. But picture four illustrates the process of recombination.
+6. I am referring to specific types of genetic mutations, such as amorphs, hypermorphs, and hypomorphs.
+7. I think G2 is when replication occurs, but I may need clarification.
+8. For the hypothetical regulatory network concerning GeneC, a mutation occurring anywhere inside the promoter region would cause an amorphic variant.
+9. A single nucleotide polymorphism (SNP) in a non-coding region might not have an effect because it may not be translated into a protein.
+10. If a mutation causes a frameshift, it could have significant effects on the protein coding region.
+
+
+Cluster 6 (121 messages)
+--------------------------------------------------------------------------------
+1. Is the black phenotype of the petunia plant recessive?
+2. I think that the black phenotype is recessive, but I do not understand why.
+3. I thought the alleles for the black and red petal colors should be represented by different letters.
+4. The mutant allele for the petunia flower is dominant because it produces more black flowers than the wild type.
+5. If the black phenotype is recessive, then both parent plants must have the recessive allele, leading to a 1/4 chance of producing a black flower and a 3/4 chance of producing red flowers. However, this is not the case based on the provided question.
+6. I think the mutant trait is dominant because none of the wildtype color was expressed in the offspring of the next generation.
+7. I believe this is because none of the wildtype color was expressed in the offspring of the next generation.
+8. The phenotype should be described as truly black.
+9. Are the traits of red flower color and straight seed pod shape both dominant?
+10. Black flowers are dominant because, when crossing an inbred line of black flowers with an inbred true breeding line of red flowers, black is dominant over red.
+
+
+Cluster 7 (152 messages)
+--------------------------------------------------------------------------------
+1. I do not know where to start with the problem regarding Molly's breeding and her puppies.
+2. If Molly is heterozygous for the licking trait, does that mean her father must also be heterozygous for the licking trait?
+3. I was guessing that Molly's genotype for the licking trait must be heterozygous.
+4. I am still very confused, but I think I understand that Molly has an nn genotype for her nose trait.
+5. I believe both of Molly's parents must possess recessive alleles.
+6. I believed Holly to have the genotype ddLl.
+7. The student does not understand the concept of dry nose being recessive in relation to Molly's genetic makeup.
+8. The student incorrectly concludes the genotypes of Molly and Rex based on the assumed dominance and recessiveness of the traits.
+9. The student mistakenly assumes Molly's phenotype to be homozygous for dry nose and heterozygous for licking ability without proper justification.
+10. The student incorrectly reaffirms the notion that Rex needs to be a carrier based on Molly's traits without establishing the necessary genetic parameters.
+
+
+Cluster 8 (83 messages)
+--------------------------------------------------------------------------------
+1. Gametes do not have homologous chromosomes; instead, they have 23 chromosomes with a single chromatid each.
+2. In gametes, there is just one of each chromosome because each gamete contributes to the formation of 4 daughter cells.
+3. Are there zero pairs of chromosomes in a gamete cell?
+4. Since gamete cells are haploid, don't they have no pairs of chromosomes?
+5. The student asserts that there are 23 pairs of homologous chromosomes in a human gamete.
+6. The student incorrectly states that there are 8 chromosomes in a fruit fly gamete.
+7. The student claims that there are 2 chromosomes in a fruit fly gamete.
+8. I do not fully understand the implications of 'haploid' in a gamete.
+9. The student misinterprets the calculation of combinations of chromosomes in gametes.
+10. The student misunderstands that a gamete has unpaired chromosomes; the wording is inaccurate.
+
+
+Cluster 9 (186 messages)
+--------------------------------------------------------------------------------
+1. Are we using only one letter to represent each phenotype?
+2. There are two homozygous genotypes for each gene.
+3. For part b, it is impossible for BB to exist because of the parental genotypes.
+4. It would not be correct to have two capital C since the genotype aaBBcc includes two recessive alleles for c.
+5. The genotypes that result in a recessive phenotype are A, C, and D.
+6. The example I provided for the genotype is AaBBCcdd.
+7. The example genotype I wrote is AaBBCcDd.
+8. Danny's genotype is Mmrr, but Harry's should be mmrr.
+9. I think that the genotype for P1 is WwCc, but I'm not sure.
+10. I believe that a Bb phenotype cannot possibly result from a BB x bb cross. However, the offspring will only yield Bb genotypes, which contradicts the statement.
+
+
+Cluster 10 (76 messages)
+--------------------------------------------------------------------------------
+1. Is nondisjunction a possible factor affecting gene expression after fertilization?
+2. Is independent assortment only applicable during meiosis?
+3. Would it be due to meiosis nondisjunction I that a gamete with XY is produced?
+4. I propose that nondisjunction occurred in both the mother and father leading to an XY sperm cell and XX egg cell, which lacks clarity and could be misleading.
+5. Independent assortment will not occur because chiasma formation does not happen.
+6. I don’t fully grasp what nondisjunction means.
+7. The nondisjunction likely occurred in meiosis I.
+8. I need assistance with this topic; I understand that non-disjunction can occur in meiosis or mitosis, and specifically in meiosis I or II, correct?
+9. I am unsure about question F regarding non-disjunction and its consequences.
+10. If non-disjunction occurred in meiosis II, it would affect only one parent, correct?
+
+
+Cluster 11 (105 messages)
+--------------------------------------------------------------------------------
+1. The answer to part D is zero.
+2. For part C, the answer should be 5/4.
+3. The answer should be 55/64.
+4. The answer provided for part A is one sixteenth (1/16), but this needs to be verified as correct.
+5. For part A, the answer is 2 with configurations 'ABC' and 'aBc'.
+6. Three.
+7. Eight.
+8. Three.
+9. Four.
+10. The number is 0.
+
+
+Cluster 12 (109 messages)
+--------------------------------------------------------------------------------
+1. The calculation of 3 multiplied by 2 for all the heterozygous loci suggests there are multiple combinations, leading to the conclusion of 64 different gametes.
+2. The student is confused about the reasoning behind multiplying to determine the number of possible gametes from heterozygous loci.
+3. The student mistakenly believes the number of different gametes from the F1 hybrid amounts to 256.
+4. If all of the traits in question are homozygous, it follows that there should only be one possible gamete produced.
+5. I am unsure how many distinct gametes can be formed without recombination.
+6. The student incorrectly states that the number of gametes is 16 without explaining how they arrived at that conclusion.
+7. The student expresses confusion regarding the determination of how many gamete types each parent can make.
+8. I believe there are 2 different gametes, but I might need clarification on this.
+9. I thought a gamete could be Aa cc, but I might be misunderstanding how gametes are formed.
+10. I thought a gamete could be A c, but I likely need to list all possible combinations.
+
+
+Cluster 13 (64 messages)
+--------------------------------------------------------------------------------
+1. I believe that the reason daughters will be white-eyed is that white eyes is a recessive condition, meaning they need both recessive alleles to express this trait.
+2. The females will be carriers (heterozygous) for the white-eyed trait, but they will not express the trait.
+3. Will all of the offspring be white-eyed or will some be carriers?
+4. The male offspring will all show the recessive white-eyed phenotype as a result of being hemizygous for the recessive allele.
+5. The daughter could possibly have white eyes if she receives the recessive white eye allele from her mother. However, if the male inherits the X chromosome from his mother that carries the white eye trait, he will also have white eyes.
+6. For the son, depending on which X chromosome he inherits, he could either have white eyes or red eyes. The daughter's phenotype also relies on the X chromosome inherited from her mother.
+7. If the white eye trait is present on both X chromosomes, then all offspring males will exhibit white eyes. However, if the female has only one X chromosome with the trait for white eyes, then one out of four males will display color blindness.
+8. For a white-eyed female, both X chromosomes must carry the allele for white eyes. However, it is necessary to clarify the implications of this.
+9. I need to assume the genotype is Xw Xw for a white-eyed female, even though it could also be Xw X.
+10. The female offspring will have the white phenotype because they inherit one white-eye allele from the white-eyed mother, while the males will have the wild-type phenotype.
+
+
+Cluster 14 (115 messages)
+--------------------------------------------------------------------------------
+1. My statement means that male calico cats are possible because they have one black X chromosome (X^B), one orange X chromosome (X^O), and one Y chromosome (Y). However, I may not fully understand the genetic implications.
+2. I believe that for part D, late X-inactivation causes the phenotype observed in Siamese cats, but I may not be accurate.
+3. Different coat patterns in tortoiseshell cats can occur due to random genetic variation, but this explanation lacks specificity about genetic mechanisms.
+4. X-inactivation in random genes can lead to a random assortment of patches of different colors in tortoiseshell cats, but it is important to note that X-inactivation affects entire X chromosomes in each cell.
+5. I believe a heterozygous female cat would be black because that's the common misconception.
+6. The vet was expecting to see multiple Barr Bodies in Ginger's cells.
+7. A likely genotype for an orange female cat is X(O)X(o) based on the information discussed.
+8. If a black male cat (X(o)Y) is crossed with an orange female cat (X(O)X(O)), the sons would be orange and the daughters would be mixed (tortoiseshell).
+9. This does seem genetically impossible unless the male cat has two X chromosomes, indicating a possible genetic anomaly.
+10. If the egg was XX and fertilized by a Y sperm, the coat color of the resulting cat would likely reflect the genotype of the egg.
+
+
+Cluster 15 (101 messages)
+--------------------------------------------------------------------------------
+1. The probability for all four genes combined is eight.
+2. I calculated the probability for all loci to be heterozygous instead of homozygous.
+3. The calculation involves finding the probability of the homozygous genotypes, AA with a probability of 2/4 multiplied by 1/4, and aa with a probability of 2/4 multiplied by 1/4, to determine the probability of the homozygous Aa Aa cross.
+4. The calculation of (1/2) raised to the power of 4 to get the probability of homozygosity for all four loci is incorrectly stated as 1/256.
+5. The probability of getting both recessive and heterozygous traits is 1/2 for both A and C; thus, multiplying them results in 1/2.
+6. The probability of getting no dominant phenotypes is 1/4, considering the genotypes aa and cc.
+7. In statistics, because the genes independently assort, the probability for each trait is 1/4, leading to a calculation of 1/4 * 1/4 = 1/16 for the total.
+8. I believe the probability for the A and C locus is 1/2.
+9. You find the probability of each gene being homozygous, and then multiply the probabilities together.
+10. I calculated the probabilities separately for each allele using Punnett squares and then multiplied the probabilities to get the final result.
+
+
+Cluster 16 (158 messages)
+--------------------------------------------------------------------------------
+1. In meiosis, does it produce four cells from one daughter cell?
+2. In meiosis, there is a reductive division in which the chromosome number decreases from diploid to haploid.
+3. Sister chromatids separate during mitosis by the spindle fibers pulling them apart.
+4. The diagram appears to show the separation of sister chromatids, but because there are two pairs, this is actually from meiosis II.
+5. Do we know that it is mitosis because it is splitting two chromosomes, and if it were meiosis, there would only be one chromosome being split?
+6. Are you suggesting that in mitosis, you do not have two sets of chromosomes?
+7. I am not too sure what the answer is regarding the differences between meiosis and mitosis.
+8. I think that this is meiosis II, but I may be mistaken.
+9. DNA replication only occurs before meiosis.
+10. I stated that the chromosome number duplicates during meiosis, which is a misconception because the number is halved during meiosis I.
+
+
+Cluster 17 (115 messages)
+--------------------------------------------------------------------------------
+1. I believe it is still meiosis I, but is it anaphase?
+2. The current stage I am identifying is metaphase.
+3. I think the stage depicted is meiosis.
+4. I believe that the only possible answers for this question are 'anaphase' and 'metaphase,' but I may not be entirely correct.
+5. I believe this stage is metaphase of meiosis I, but I may be incorrect.
+6. I think this is metaphase of meiosis I, but I may not be accurate.
+7. I believe that diagram 5 shows anaphase of mitosis, but I'm not sure.
+8. I believe that this diagram shows anaphase of meiosis II, but I'm not certain.
+9. I think this is anaphase of meiosis II, but I may be wrong.
+10. I believe that this diagram represents metaphase of meiosis II, but I could be mistaken.
+
+
+Cluster 18 (45 messages)
+--------------------------------------------------------------------------------
+1. The student is asking if restless leg syndrome is dominant and whether red hair is recessive.
+2. Jerry and Cali must be heterozygous for restless legs syndrome.
+3. Molly does not have restless leg syndrome, so I believe her genotype cannot be recessive.
+4. I think Sean's genotype is RR for restless leg syndrome and mm for red hair.
+5. I believe Jerry's genotype for restless leg syndrome is Rr, but he does not have the syndrome because we do not know what his parents' genotypes are for that trait.
+6. I believe Henry has the genotype mm for red hair and R_ for restless leg syndrome.
+7. I believe that Cali, Betty, Jerry, Molly, and Sean must be heterozygous (Rr) for restless leg syndrome.
+8. I believe that Henry and Danny must be heterozygous (Rr) for restless leg syndrome.
+9. I believe Cali, Danny, and Betty might be heterozygous (Rr) for restless leg syndrome.
+10. J and C must be heterozygous for restless leg syndrome as a conclusion from the initial discussion.
+
+
+Cluster 19 (233 messages)
+--------------------------------------------------------------------------------
+1. Isn't it true that a dominant trait must be homozygous, meaning both letters in the genotype would have to be capital letters?
+2. BB is not possible because both parents must have a dominant B for their offspring to have BB, but one parent has both recessive bb.
+3. It is not possible to obtain all recessive phenotypes in this cross.
+4. I was under the impression that true breeding must be characterized by dominant homozygous alleles.
+5. Is fertilization considered a genetic event?
+6. Is it because all the genes that were on one chromosome remain on that same chromosome, so they will be inherited together? Or is that incorrect?
+7. Females have one dominant allele, while the male has only recessive alleles.
+8. But don't her parents need to be heterozygous to ensure that she has at least one recessive allele?
+9. But don't her parents need to be heterozygous to ensure that she has at least one recessive allele?
+10. The female offspring would be tortoiseshell, not just tortoise.
+
+
+Cluster 20 (163 messages)
+--------------------------------------------------------------------------------
+1. The student believes that the presence of extra X DNA is still being expressed, which may imply they misunderstand the implications of X-inactivation.
+2. The student incorrectly believes that having two X chromosomes in females means they are more likely to exhibit traits associated with Drosophila in general.
+3. X-inactivation is random for each gene is a misunderstanding. In reality, X-inactivation occurs randomly for the entire X chromosome in each cell.
+4. I am suggesting that the condition could be Down syndrome, which is incorrect as Down syndrome is specifically trisomy 21, while XXY corresponds to Klinefelter syndrome.
+5. I believe this means that the inactivated X chromosome must be from the mother rather than the father, which indicates a misunderstanding about X inheritance.
+6. The inactivated X chromosome is the black chromosome.
+7. Three X chromosomes would mean expecting three Barr Bodies.
+8. The extra X chromosome could be caused by nondisjunction during meiosis I.
+9. The surprising health impact is not determined by which parent the X chromosome is inherited from.
+10. The timing of X-inactivation changes based on whether it occurs during meiosis or mitosis, is that correct?
+
+
+Cluster 21 (98 messages)
+--------------------------------------------------------------------------------
+1. The F1 generation will be homozygous BB for black flowers and homozygous bb for red flowers. The F2 generation will consist entirely of heterozygous Bb individuals, which will all display the black flower phenotype.
+2. The calculation of 2 raised to the power of 3 equals 8 types of gametes, implying that all three loci are heterozygous in the first filial (F1) hybrid.
+3. I believe the F1 hybrid is produced from the cross of AABBCC with aaBBcc.
+4. I believe there are none of the heterozygous loci in the F1 hybrid.
+5. There are 27 F2 genotypes possible.
+6. The F2 genotypes are all homozygous dominant genotypes.
+7. Wait, for that question, we are looking at the heterozygous loci and then determining how many of them are homozygous.
+8. But it does not specify what the F1 hybrids are.
+9. I thought the F1 hybrid genotype was AABBCC, but I understand now that I was mistaken.
+10. I think there is only 1 heterozygous locus in the F1 hybrid.
+
+
+Cluster 22 (81 messages)
+--------------------------------------------------------------------------------
+1. The student expresses confusion about the calculation process, questioning whether the probability for trait A is 1/2 and if the probability for trait D is also 1/2.
+2. I am not clear on how to calculate the probabilities for the scenario.
+3. You add the probabilities to find the total probability.
+4. The probability is 0.
+5. I do not understand how to apply the addition rule for probabilities.
+6. I think the answer is simply n for the probability.
+7. I believe the probability for part A is expressed as (1/2)^4, but I am uncertain.
+8. I think the probability for part D is 11/16, but I need to confirm this.
+9. The probability fraction being 1 out of 6 is not feasible in this genetic distribution.
+10. I mistakenly state that the probability is five out of four, which is not viable since probabilities cannot exceed one.
+
+
+Cluster 23 (60 messages)
+--------------------------------------------------------------------------------
+1. In order for Folly to have a dry nose, both parents must carry the recessive gene.
+2. If both are Ww ll, what phenotypes will their puppies have? Will any puppies be able to lick their nose? Why or why not?
+3. The allele for licking is represented by the letter W, and the allele for not being able to lick is represented by the letter w.
+4. The dogs named Pex and Folly cannot lick their noses, indicating that they must have the genetic makeup of ll. This means the dogs named Rex and Molly must contain at least one allele for licking, represented as L. Since Rex and Molly can lick their noses, they must have the genotype Ll.
+5. I believe that the best option to breed for the most puppies without the dry nose or non-licking phenotype is to choose Molly.
+6. Rex's nose genotype can either be Ww or WW, but only Ww fits with the information given.
+7. The reasoning is that since both Folly and Rex are unable to lick their noses, their parents must carry recessive alleles (w and l) to explain the observed licking trait in the offspring.
+8. The father can have a genotype of either Ll or LL for the licking trait.
+9. One-fourth of the puppies from the breeding of Rex and Holly would be true breeding for both the wet nose and licking trait.
+10. Tex and Holly should be bred because they have dominant alleles for having a wet nose and the ability to lick their noses.
+
+
