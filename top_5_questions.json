@@ -1,0 +1,69 @@
+{
+  "top_5_questions": [
+    {
+      "rank": 1,
+      "cluster_id": 1,
+      "topic_label": "Gene Linkage and Inheritance Patterns",
+      "description": "Students are examining the implications of gene linkage and inheritance patterns through specific traits and alleles, questioning concepts such as nondisjunction and trait representation.",
+      "significance": "Understanding gene linkage is essential for grasping inheritance patterns, which can explain phenotypic variations in offspring and inform about genetic predictability in breeding experiments.",
+      "sample_messages": [
+        "The student is speculating that nondisjunction might be the explanation for the presence of XY chromosomes.",
+        "The student seeks an explanation of why the father cannot be homozygous recessive.",
+        "Identifying specific alleles contributed by each parent for coat color."
+      ]
+    },
+    {
+      "rank": 2,
+      "cluster_id": 4,
+      "topic_label": "Punnett Squares and Genetic Crosses",
+      "description": "This cluster focuses on the use of Punnett squares and reciprocal crosses to predict genetic outcomes, illustrating how students apply these tools to solve genetic problems.",
+      "significance": "Mastery of Punnett squares is crucial for students to accurately predict inheritance patterns and understand probability in genetics, forming the foundation for more complex genetic analysis.",
+      "sample_messages": [
+        "Should I create a Punnett square to determine the possible genetic outcomes for this cross?",
+        "What is meant by 'reciprocal cross'?",
+        "The student lists the possible offspring genotypes resulting from the reciprocal cross but seeks confirmation on their accuracy."
+      ]
+    },
+    {
+      "rank": 3,
+      "cluster_id": 11,
+      "topic_label": "Probability in Genetics",
+      "description": "Questions in this cluster revolve around calculating the probabilities of offspring genotypes and phenotypes in various genetic crosses, indicating students' attempts to understand genetic predictions quantitatively.",
+      "significance": "Comprehension of genetic probability is vital for students to assess genetic risks, improve accuracy in breeding decisions, and engage effectively in genetic counseling scenarios.",
+      "sample_messages": [
+        "Do I multiply the probabilities for each gene's alleles together to find the overall genotype probability?",
+        "What is the probability of being homozygous at both loci together?",
+        "Can you clarify if the final obtained probability of 0.125 is correct for the genotype AaBbCcDd based on previous calculations?"
+      ]
+    },
+    {
+      "rank": 4,
+      "cluster_id": 9,
+      "topic_label": "Sex-Linked Inheritance and Drosophila Genetics",
+      "description": "This cluster addresses specific examples of sex-linked traits using Drosophila as a model organism, with students exploring inheritance patterns and phenotypic outcomes.",
+      "significance": "Studying sex-linked inheritance is essential for understanding how certain traits are transmitted across generations, particularly in organisms with sex chromosomes, providing insights into genetic diseases and sex determination.",
+      "sample_messages": [
+        "The student is providing the genotypes for the reciprocal cross involving a white-eyed male (XwY) and a wild-type female (XWXW).",
+        "In the reciprocal cross, would the male offspring have the wild-type X chromosome from their mother, while the females would have a mix, leading to all offspring having red eyes?",
+        "Because white eye color in Drosophila is a recessive trait, meaning a fly needs both recessive alleles to express the white-eyed phenotype."
+      ]
+    },
+    {
+      "rank": 5,
+      "cluster_id": 3,
+      "topic_label": "Breeding Strategies and Genotypic Expectations",
+      "description": "Students analyze breeding scenarios to predict offspring phenotypes and genotypes based on the alleles of parent organisms, demonstrating their understanding of inheritance principles.",
+      "significance": "Proficiency in formulating breeding strategies is crucial for students to apply principles of genetics in practical scenarios, such as agriculture, animal breeding, and conservation biology.",
+      "sample_messages": [
+        "For the nose trait, I believe Molly’s genotype must be aa.",
+        "If Molly's mother cannot lick her nose, then she is homozygous recessive for the licking trait.",
+        "The student suggests that breeding Rex and Holly would avoid dry nose/non-licking puppies."
+      ]
+    }
+  ],
+  "api_usage": {
+    "input_tokens": 6338,
+    "output_tokens": 775,
+    "total_tokens": 7113
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "best_questions": [
+    {
+      "rank": 1,
+      "cluster_id": 1,
+      "topic_label": "Understanding Alleles and Traits",
+      "description": "Students are exploring the concepts of alleles, their inheritance, and implications for traits in various genetic scenarios.",
+      "significance": "This theme is crucial for solidifying students' grasp of basic genetic principles, allele interactions, and how they manifest in phenotypes.",
+      "sample_messages": [
+        "The student is seeking an explanation of why the father cannot be homozygous recessive.",
+        "Identifying specific alleles contributed by each parent for coat color.",
+        "The student asserts expected numbers for each phenotype based on a total progeny count."
+      ]
+    },
+    {
+      "rank": 2,
+      "cluster_id": 4,
+      "topic_label": "Reciprocal Cross and Genetic Outcomes",
+      "description": "Students inquire about the purpose and implications of performing reciprocal crosses in genetics, specifically regarding expected offspring outcomes.",
+      "significance": "Understanding reciprocal crosses helps students comprehend sex-linked traits and mendelian inheritance patterns, enhancing their ability to predict genetic outcomes.",
+      "sample_messages": [
+        "What is meant by 'reciprocal cross'?",
+        "Can you explain what is meant by a reciprocal cross in genetics?",
+        "Can you explain why the first cross resulted in 4 phenotypes instead of 8?"
+      ]
+    },
+    {
+      "rank": 3,
+      "cluster_id": 3,
+      "topic_label": "Genotypic Predictions and Breeding Strategies",
+      "description": "Students focus on making predictions about genotypes and strategizing breeding plans based on observed phenotypes and traits.",
+      "significance": "Mastery of genotypic predictions is essential for practical applications in breeding, conservation genetics, and understanding inheritance patterns.",
+      "sample_messages": [
+        "For the nose trait, I believe Molly’s genotype must be aa.",
+        "Molly's genotype is ddLl, indicating she is homozygous recessive for the dry nose trait.",
+        "The student suggests that breeding Rex and Holly would avoid dry nose/non-licking puppies."
+      ]
+    },
+    {
+      "rank": 4,
+      "cluster_id": 10,
+      "topic_label": "Genotype Determination in Offspring",
+      "description": "Students evaluate how to deduce the genotypes of offspring through understanding co-dominance and recessive traits from parental phenotypes.",
+      "significance": "Learning to determine genotypes from observed phenotypes is foundational for genetics, aiding students in practical scenarios like animal breeding or genetic counseling.",
+      "sample_messages": [
+        "The student believes that Rex's genotype must be heterozygous for both traits based on the analysis of puppy phenotypes.",
+        "To confirm Molly’s licking ability genotype, should I determine her genotype by analyzing the number of recessive offspring?",
+        "Isn’t Molly’s mother’s genotype ll, given she cannot lick?"
+      ]
+    },
+    {
+      "rank": 5,
+      "cluster_id": 11,
+      "topic_label": "Probability in Genetic Crosses",
+      "description": "Students engage with calculating probabilities of offspring phenotypes and genotypes in various genetic crosses, highlighting the importance of probability in genetics.",
+      "significance": "Understanding how to calculate genetic probabilities empowers students to make informed predictions about breeding outcomes and genetic diversity.",
+      "sample_messages": [
+        "Do I multiply the probabilities for each gene's alleles together to find the overall genotype probability?",
+        "What is the probability that all four traits are recessive?",
+        "The student is questioning the probability of getting a particular genotype from the parental cross."
+      ]
+    },
+    {
+      "rank": 6,
+      "cluster_id": 12,
+      "topic_label": "Nondisjunction and Genetic Outcomes",
+      "description": "Students are exploring the concept of nondisjunction and its implications on gamete formation and resulting phenotypes in offspring.",
+      "significance": "Grasping nondisjunction is crucial for understanding genetic disorders and variations in chromosome number, informing students of real-world genetic implications.",
+      "sample_messages": [
+        "The student speculates that nondisjunction during meiosis II might yield XX gametes.",
+        "For part A of the problem, I think nondisjunction in the sperm during meiosis II might be the cause.",
+        "The student identifies that meiosis incorporates crossing over, which is a fundamental concept distinguishing meiosis from mitosis."
+      ]
+    },
+    {
+      "rank": 7,
+      "cluster_id": 2,
+      "topic_label": "Linkage and Gene Mapping",
+      "description": "Students inquire about gene linkage, how it affects inheritance patterns, and its representation in genetic problems, reflecting an understanding of gene interactions.",
+      "significance": "This theme is significant for advanced genetics, as understanding gene linkage is essential for genetic mapping and understanding complex traits.",
+      "sample_messages": [
+        "The student is asking for clarification on how linkage of genes would be presented in a genetics problem.",
+        "The student is asking for clarification about the concept of true breeding organisms in genetic contexts.",
+        "The student is asking for clarification on what is meant by allele symbols in genetics."
+      ]
+    },
+    {
+      "rank": 8,
+      "cluster_id": 9,
+      "topic_label": "Drosophila Genetics and Sex-Linked Traits",
+      "description": "Students delve into the genetics of Drosophila, particularly sex-linked traits such as eye color, and the implications for offspring based on gender.",
+      "significance": "Understanding sex-linked traits using Drosophila serves as an engaging model for complex inheritance patterns and genetic mechanisms in organisms.",
+      "sample_messages": [
+        "In the reciprocal cross, would the male offspring have the wild-type X chromosome from their mother, while the females would have a mix, leading to all offspring having red eyes?",
+        "How should I draw the Punnett square for the cross between the white-eyed female and the wild-type male?",
+        "Because white eye color in Drosophila is a recessive trait, meaning a fly needs both recessive alleles to express the white-eyed phenotype."
+      ]
+    }
+  ],
+  "api_usage": {
+    "input_tokens": 6337,
+    "output_tokens": 1087,
+    "total_tokens": 7424
+  }
+}

@@ -1,0 +1,311 @@
+COMMON QUESTIONS AND MISCONCEPTIONS BY CLUSTER
+================================================================================
+
+Cluster 0 (18 messages)
+--------------------------------------------------------------------------------
+1. In a chi-square test when conducting a backcross, should the null hypothesis be based on the assumption of a normal Mendelian cross or should it be structured around an X-linked cross?
+2. In genetics, what is the general format for writing a null hypothesis?
+3. Is the null hypothesis also simply what is expected?
+4. The null hypothesis states that the observed phenotypes follow a 9:3:3:1 ratio, correct?
+5. Can you tell me the criteria for when to accept or reject the null hypothesis?
+6. The student is inquiring if all calculations and analysis must be done for question A concerning the null hypothesis for phenotype segregation.
+7. The student is seeking confirmation regarding the interpretation of failing to reject the null hypothesis based on the chi-square analysis.
+8. The student is concluding that they will fail to reject the null hypothesis based on their chi-square analysis.
+9. The student is asking for the definition and significance of the null hypothesis in the context of genetic studies.
+10. The student is expressing confusion about the specific meaning of the 'null hypothesis' and its application in genetic studies.
+
+
+Cluster 1 (485 messages)
+--------------------------------------------------------------------------------
+1. Is question A referring to genotypes, which denote the types of chromosomes or genetic makeup they have?
+2. So, do we need to use the phenotypes of the children to determine the parents' genotypes, or is there a way to do it without that information?
+3. Can we use just one puppy to determine the parents' genotypes, or do we need to consider all four puppies?
+4. Could being homozygous refer to either a dominant or recessive trait?
+5. How can I determine if the mutant phenotype is dominant or recessive?
+6. What alleles can we assign to the mutant phenotype in this problem?
+7. How do I determine which genotype corresponds to the given problem?
+8. Can I create a Punnett square to help understand the genotype combinations?
+9. Why is the total count 3 for gene A? Is it because it includes two dominant and one recessive allele?
+10. Does it matter in determining phenotypes that there are three dominant alleles and one recessive allele present?
+
+
+Cluster 2 (58 messages)
+--------------------------------------------------------------------------------
+1. For question C, is it asking about breeding the puppies together?
+2. In part C, what is it asking me to name specifically?
+3. The student is asking for clarification on the term "true breeding," which refers to being homozygous for the trait involved.
+4. The student is asking for help with identifying the F1 hybrid genotypes from the crosses described.
+5. The student is asking for verification about the genotype of Holly.
+6. The student is asking about Tex's genotype in relation to others discussed.
+7. The student is asking for clarification regarding the probability question related to genotypes.
+8. The student is asking for clarification on the terminology regarding showing the dominant phenotype across multiple traits.
+9. The student is asking if the mutation is dominant due to the absence of the wildtype phenotype in the next generation of offspring.
+10. The student is asking for the definition of the term ‘progeny’ in genetic contexts.
+
+
+Cluster 3 (64 messages)
+--------------------------------------------------------------------------------
+1. Since Molly is recessive for the dry nose trait, could the allele representation be a lowercase 'd'?
+2. Does the allele for the licking trait need to be the same letter as for the nose trait, or should it be a different letter?
+3. Can we represent the nose trait with 'N' for the dominant wet nose allele?
+4. Why do the puppies automatically have a homozygous dry nose genotype represented as 'nn'?
+5. Wouldn't all possible combinations have the potential for producing puppies with a dry nose phenotype?
+6. The genotypes of the dogs Molly and Rex are: Molly (homozygous recessive for dry nose dd and heterozygous for licking Ww) and Rex (heterozygous for wet nose Dd and heterozygous for licking Ww).
+7. Molly's mother must have the genotype of Ddww to ensure that she can contribute the recessive w allele necessary for Molly's dry nose phenotype along with the required dominant D for the wet nose.
+8. To minimize the chances of having puppies with dry noses (the recessive trait) and a lack of licking behavior, one would breed Rex and Holly.
+9. So would Molly's genotype for dry nose be 'dd' and Rex's be 'Dd'?
+10. Would Pex have the same phenotype or genotype as Rex since she also has a wet nose?
+
+
+Cluster 4 (92 messages)
+--------------------------------------------------------------------------------
+1. What is a monohybrid cross in genetic studies?
+2. How is the phenotypic ratio determined in a genetic cross?
+3. Can the ratio be expressed as it is, or must it be in fractional terms?
+4. In this case, do I need to cross each individual allele?
+5. There are four unique phenotypes resulting from the genetic cross.
+6. The expected phenotype ratio in the F2 generation would be 3 black flowers to 1 red flower.
+7. To represent the self-cross, I would circle around the cross and use B and b to indicate the dominant and recessive alleles of the gene.
+8. The student inquires whether the black phenotype should remain as the dominant trait in a genetic cross.
+9. The student is clarifying that there are indeed three loci for the first cross.
+10. The student is seeking confirmation about the tutor's breakdown regarding the F2 generation for the cross.
+
+
+Cluster 5 (51 messages)
+--------------------------------------------------------------------------------
+1. What does 'true breeding' mean in the context of the dry nose trait?
+2. The student proposes that the true-breeding black parent’s genotype is BB.
+3. The student is asking if the genotype AABBcc is considered true breeding based on its homozygosity.
+4. The student wants to know if both genotypes AABBCC and aabbcc are true breeding regarding homozygosity.
+5. The student is asking if the number of possible true-breeding genotypes is 4.
+6. The student is asking if the probability of being true breeding for the F2 generation is 1/4.
+7. Can you explain the concept of true breeding in genetics, particularly in relation to dominant and recessive traits?
+8. Is the definition of true breeding limited to being homozygous, or must it specifically refer to homozygous dominant alleles only?
+9. What does true breeding mean in the context of inheritance?
+10. What is the method for calculating the probability of obtaining a true breeding genotype in offspring?
+
+
+Cluster 6 (52 messages)
+--------------------------------------------------------------------------------
+1. Is Cross 2 considered the F1 generation?
+2. The F1 generation can have the genotypes Bb or BB for producing black flowers and bb for producing red flowers.
+3. In the F2 generation, the expected genotype ratios are 1/4 BB, 1/2 Bb, and 1/4 bb.
+4. The F1 generation will exhibit all black phenotypes, while the F2 generation will have a ratio of 3 black phenotypes to 1 red phenotype.
+5. In the F2 generation, there should be 1 BB and 2 Bb genotypes showing black phenotype, and 1 bb genotype showing red phenotype.
+6. The student is confirming the heterozygosity in the F1 hybrid genotype, indicating they’re recognizing the heterozygous trait.
+7. By F1 hybrid, does that refer to the offspring of the cross AABBCC × aaBBcc?
+8. For the F2 generation, do I perform a cross between F1 x F1?
+9. Is the F1 generation represented by the genotype Bb?
+10. The first part of the question asked me to perform a cross between BB and bb, correct?
+
+
+Cluster 7 (29 messages)
+--------------------------------------------------------------------------------
+1. At a significance level of p=0.05 and with three degrees of freedom, what is the critical value we should aim to not exceed?
+2. Why is the value of n equal to 6 in this context?
+3. Is the calculation for chi-square (1800-1784)/1784?
+4. Is the critical value at p = 0.05 equal to 7.82?
+5. For the white and short phenotype, the chi-square calculation I perform will be 1 - (184-200.5)^2/200.5.
+6. The N value for the organism in the diagram is 2.
+7. For the total chi-square value, I will sum the calculated values: 0.232 + 0.568 + 0.183 + 1.357.
+8. I obtained a total chi-square value of 2.34, and I believe the degrees of freedom will be 1.
+9. Since my chi-square value is below 7.815, I conclude that it is less than the critical value.
+10. I accept the null hypothesis because my chi-square value is below the critical value.
+
+
+Cluster 8 (40 messages)
+--------------------------------------------------------------------------------
+1. What are alleles again, specifically in the context of genetics?
+2. But does that mean the father must also be heterozygous for the licking trait?
+3. What does 'wild type' mean in genetic terms?
+4. What does the term 'nomenclature' mean in a genetic context?
+5. In this context, what do you mean by 'alleles'?
+6. What does the term 'progeny' refer to in genetics?
+7. Where does the value of 3 originate from in this context?
+8. What is phenotypic segregation and how does it occur in genetics?
+9. What does independent assortment mean in genetics?
+10. For problem D, what does it mean by the N value, which refers to the haploid number of chromosomes?
+
+
+Cluster 9 (69 messages)
+--------------------------------------------------------------------------------
+1. The petunia mutant allele is dominant because it produces more black flowers compared to the wild type.
+2. For part b, why is the wild type denoted as "b" in lowercase?
+3. But why is the wild type considered recessive?
+4. Are you inquiring whether the offspring of the Drosophila would express the white eyes trait?
+5. What are the possible alleles for the white eye gene in Drosophila?
+6. What are the correct genotypes for the white-eyed female and the wild-type male?
+7. What would be the correct genotype for the wild-type male?
+8. Because white eye color in Drosophila is a recessive trait, meaning a fly needs both recessive alleles to express the white-eyed phenotype.
+9. Identifying the genotype for the white-eyed female Drosophila.
+10. The genotype of a wild-type male Drosophila given the sex-linked nature of the eye color trait.
+
+
+Cluster 10 (88 messages)
+--------------------------------------------------------------------------------
+1. What is Molly's genotype, specifically referring to the genetic makeup that determines her traits?
+2. How can I determine whether Holly and Rex are homozygous or heterozygous for their licking trait, given that the Punnett square shows both 'LL' and 'Ll'?
+3. Are there four variations for each genotype?
+4. Since the puppies Pex and Folly cannot lick their noses, they must have the genotype ll, which indicates that both Rex and Molly must have at least one l allele, and since Rex and Molly can lick their noses, they must each have one dominant and one recessive l allele, thus they must be Ll.
+5. The father, or Dad, could either have the genotype Ll or the homozygous dominant genotype LL.
+6. For Molly's genotype, I believe she has wwLl, while Rex's genotype is WwLl.
+7. Molly's mother has the genotype Wwll, and her father has the genotype wwLl.
+8. Molly inherits her L allele from her father, who is heterozygous for the licking trait.
+9. I think Molly's genotype for red hair must be mm since it is a recessive trait.
+10. The student attempts to clarify the correct genotypes for Molly and Rex.
+
+
+Cluster 11 (102 messages)
+--------------------------------------------------------------------------------
+1. The student seeks confirmation whether the probability for a recessive phenotype is 1/4.
+2. What is the probability of getting progeny that show dominant phenotypes for any of the traits present in the cross?
+3. For gene A, is the probability of being recessive (aa) 1/4?
+4. For gene B, is the probability of being homozygous recessive (bb) 1/2?
+5. For gene C, is the probability of being homozygous recessive (cc) 1/2?
+6. For gene D, is the probability of being homozygous recessive (dd) 1/4?
+7. The probability of being recessive for all four genes at once is 1/64.
+8. how do you find the probability of each gene being homozygous, then multiply the probabilities together?
+9. Is the probability of producing a homozygous genotype in the offspring calculated by multiplying the probabilities of each respective gene being homozygous across the trait distributions?
+10. I calculate the probability of all recessive phenotypes to be 31/32.
+
+
+Cluster 12 (73 messages)
+--------------------------------------------------------------------------------
+1. The student identifies Diagram V as anaphase II without providing further context.
+2. The student states that Diagram VI is metaphase II without elaborating on reasoning.
+3. The similarities between mitosis and meiosis include that DNA replication still occurs and that both metaphase II in meiosis and metaphase in mitosis involve the formation of metaphase plates where sister chromatids are pulled apart.
+4. Is independent assortment a concept that applies only during meiosis and not during mitosis?
+5. Can you explain an example of meiosis I and II nondisjunction using genotypes to illustrate the error?
+6. What would be the genotypes of the gametes if nondisjunction occurred during meiosis II in the formation of the father's gametes? Could it be XX or YY?
+7. Is DNA duplication a similarity between mitosis and meiosis?
+8. are the only possible answers for the stages of cell division anaphase and metaphase?
+9. are the only possible answers for the stages of cell division anaphase and metaphase?
+10. the first diagram represents anaphase in meiosis I.
+
+
+Cluster 13 (72 messages)
+--------------------------------------------------------------------------------
+1. The student states that there are 23 pairs of chromosomes, one of each chromosome from the mother and father.
+2. The student states there are 8 chromosomes and 16 chromatids in the fruit fly, indicating an understanding of chromosome replication.
+3. The student correctly states that gametes contain just one of each chromosome because they produce four daughter cells during meiosis.
+4. The student articulates that the purpose of having one chromosome in gametes is to ensure that the combination of sperm and egg results in a diploid (2n) cell.
+5. The student acknowledges that non-disjunction can lead to fatal outcomes or syndromes due to abnormal chromosome counts.
+6. The student comments that each gamete could inherit either the maternal or paternal chromosome, commenting on genetic diversity.
+7. N equals 2 because there are two unique chromosome types in the cell, which remain constant even during cell division.
+8. Is mosaicism the same as X-inactivation, which occurs in some cells but not in others?
+9. For part a, can I state that two differences are: mitosis always results in diploid cells while meiosis results in haploid cells, and that mitosis occurs in somatic cells while meiosis occurs in germline cells?
+10. what is Klinefelter syndrome, the genetic condition that occurs when a male has two X chromosomes and one Y chromosome (XXY)?
+
+
+Cluster 14 (53 messages)
+--------------------------------------------------------------------------------
+1. From where does the number 16 come in the context of possible genotype combinations?
+2. So, would the total number of genotypes be 7?
+3. The student states a calculation of 2^4 equals 16 to determine the number of different types of gametes based on chromosome types.
+4. The student is inquiring about a more efficient method to calculate the number of F2 genotypes for cross 2.
+5. Can you explain the rationale behind multiplying the number of allele options to determine possible gametes?
+6. What formula can be used to calculate the number of possible gametes from a given number of heterozygous loci?
+7. What steps should I follow to calculate the number of phenotypes in the F2 generation?
+8. Does question A inquire about the total number of different gametes that can be produced from breeding two F1 hybrid parents together?
+9. Is the formula for determining the number of gametes based on the number of heterozygous loci '2 to the power n'?
+10. Can you explain the reasoning for why the number of distinct gametes is 16?
+
+
+Cluster 15 (45 messages)
+--------------------------------------------------------------------------------
+1. The student calculates the expected number of offspring with the dominant phenotype as 1/4 multiplied by 120, resulting in 30.
+2. To achieve offspring that are homozygous dominant for both traits, what two dogs should be bred, given that both should express both dominant phenotypes?
+3. What is the probability of expressing a dominant phenotype for gene A?
+4. What is the probability of expressing a dominant phenotype for gene C?
+5. Since I am crossing one homozygous recessive genotype with one homozygous dominant genotype, the expected result will yield only the dominant phenotype in the F1 generation.
+6. The probabilities for the dominant phenotype will be 3/4 for A, 1/2 for B, 1/2 for C, and 3/4 for D.
+7. How do I find out the fraction that shows the dominant phenotype for all four traits?
+8. For the dominant phenotype, can it be either homozygous (AA) or heterozygous (Aa)?
+9. From my calculations, does the fraction show the dominant phenotype for all four traits equal 9/64?
+10. The genotypes that would express the dominant phenotype for the A gene.
+
+
+Cluster 16 (39 messages)
+--------------------------------------------------------------------------------
+1. Is n just referring to the number of unique chromosomes present in a cell, regardless of whether they come in pairs or not?
+2. what is the haploid number of chromosomes (n) in humans?
+3. what is the haploid number of chromosomes (n) in humans, considering that humans have 23 chromosomes in their gametes?
+4. How many homologous pairs are there in a human cell during the G1 phase?
+5. How many homologous pairs are present in a human gamete?
+6. I think independent assortment will still happen due to the positioning of homologous chromosomes.
+7. How many chromosomes are there in total in humans, particularly in a diploid cell?
+8. How many total chromosomes does a typical human cell have?
+9. Can you explain why G1 has 23 chromosomes instead of 46?
+10. Can you explain why G1 has 23 chromosomes instead of 46?
+
+
+Cluster 17 (34 messages)
+--------------------------------------------------------------------------------
+1. How is the answer supposed to be written? Should it be in the form of a ratio?
+2. Why is the answer for probability g equal to 64?
+3. If the answer for part a is 1/16, what are the probabilities for each gene?
+4. Why isn't the answer for part C 3/8?
+5. For part A, is the answer 3/4?
+6. For part C, is the answer 1/2?
+7. Should I be rounding my answer to 2 significant figures?
+8. Is my answer complete enough to receive full credit?
+9. For part C, why wouldn't the answer be meiosis?
+10. So, the answer for how many chromosomes are present in G2 is 8?
+
+
+Cluster 18 (21 messages)
+--------------------------------------------------------------------------------
+1. What happens to DNA during the S phase of the cell cycle?
+2. What happens during the G1 phase of the cell cycle?
+3. How many chromatids are present in the G2 phase after DNA replication in humans?
+4. During the cell cycle, especially after DNA replication, can you explain how the chromosome number behaves?
+5. the number of chromosomes present in the cell during the stage helps determine if it is mitosis or meiosis.
+6. I am suggesting that the number of chromosomes present during a specific stage of the cell cycle is 4.
+7. I am stating that the number of chromosomes at the G2 phase, where they are replicated, is 8.
+8. In the context of cell division, how many chromosomes are there in a tetrad?
+9. In the context of the cell cycle, why do we count 46 chromosomes during the G2 phase when the chromosomes have replicated during the S phase?
+10. In the context of the cell cycle, can you describe what occurs during the G1 phase?
+
+
+Cluster 19 (19 messages)
+--------------------------------------------------------------------------------
+1. Sean could potentially be heterozygous (Rr) or homozygous (RR) for restless leg syndrome, but I am not sure.
+2. I believe the genotype for the parents of a child with restless leg syndrome must be Rr.
+3. I think Jerry's genotype should be mm for red hair and R for restless leg syndrome.
+4. I think Cali's genotype for melanin should be M- (dominant) and R- (for restless leg syndrome).
+5. I believe Cali's genotype must be M- for melanin and R- for restless leg syndrome.
+6. For Henry, I suppose his genotype should be mm for red hair and R- for restless leg syndrome.
+7. I believe Cali and Jerry must be heterozygous (Rr) for restless leg syndrome.
+8. The student is stating that there is a 50% chance for offspring to have restless leg syndrome and a 50% chance not to have it.
+9. The student suggests that individuals M, S, and B might also have one dominant and one recessive allele for restless leg syndrome.
+10. The student discusses the possible genotypes of M and B regarding their alleles for restless leg syndrome, considering inheritance patterns.
+
+
+Cluster 20 (33 messages)
+--------------------------------------------------------------------------------
+1. The student explains their calculation for the expected number of offspring exhibiting the dominant phenotype based on the probabilities of B, D, Aa, and Cc.
+2. The student explains their reasoning for calculating the probability of obtaining both recessive and heterozygous traits for A and C as 1/2.
+3. The student explains that Diagram I shows the separation of homologous chromosomes, indicating it is occurring during meiosis I.
+4. The student explains that the number 4 stands for the haploid number of chromosomes, denoting independent assortment.
+5. The student explains that naming genes after the mutant phenotype helps clarify which is wild type and which is mutant.
+6. The student explains the reasoning behind using multiplication for independent events in genetics.
+7. The student explains their reasoning for determining that N=2 based on the presence of two types of homologous chromosomes in the separation.
+8. The student explains that since M is dominant, Cali does not display red hair; however, she passed the recessive m allele to her son, resulting in red hair, assuming the father also contributed an m.
+9. The student explains that X-inactivation allows for the reduction of impact from additional X chromosomes.
+10. The student asks if the independent assortment of chromosomes explains the distinction of gametes produced from meiosis without recombination.
+
+
+Cluster 21 (22 messages)
+--------------------------------------------------------------------------------
+1. The student asks how many chromosomes and chromatids there will be in G2, stating there are 46 chromosomes and 92 chromatids.
+2. Nondisjunction can occur in both mitosis and meiosis, and both processes involve cohesin, which is a protein that keeps sister chromatids together.
+3. Can the cell depicted be either in mitosis metaphase or meiosis metaphase II, since both processes involve separating sister chromatids at the centromere?
+4. Are the structures being separated sister chromatids?
+5. metaphase is when the chromosomes or chromatids align at the metaphase plate, and anaphase is when the chromosomes are separated by kinetochores from their centromeres.
+6. Can you explain the difference between homologous chromosome pairs and sister chromatids?
+7. In this diagram, the structure being separated is sister chromatids.
+8. The student observes that sister chromatids are positioned on opposite sides during the observed nuclear division stage.
+9. because, in mitosis, sister chromatids are separated while homologous chromosomes remain together.
+10. these are sister chromatids, indicating it is anaphase during meiosis II.
+
+

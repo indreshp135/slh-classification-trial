@@ -1,0 +1,311 @@
+COMMON QUESTIONS AND MISCONCEPTIONS BY CLUSTER
+================================================================================
+
+Cluster 0 (104 messages)
+--------------------------------------------------------------------------------
+1. The student is asking how to begin answering question C.
+2. The student is questioning the tutor’s correctness regarding the information provided.
+3. The student is asking for a hint regarding the task or problem they are currently working on.
+4. The student is asking for a hint about the topic or problem they need assistance with.
+5. The student is requesting a hint to assist with their understanding of the problem they are currently trying to solve.
+6. The student is asking for guidance on where to begin in solving the problem or answering the questions.
+7. The student is asking for an explanation of what the variable "n" represents in the context of the formulas discussed.
+8. The student is asking for guidance on how to initiate the question regarding the monohybrid cross.
+9. The student states that they cannot see the image provided in the conversation.
+10. The student requests a text-based representation of the diagrams.
+
+
+Cluster 1 (88 messages)
+--------------------------------------------------------------------------------
+1. The student is asking if the probability of getting a true-breeding progeny is 1/4.
+2. Is there an easier method to calculate probabilities for each gene without using Punnett squares every time?
+3. I do not understand how to calculate the probability of an F2 progeny being true-breeding. Can you explain?
+4. Can I use this formula even if the probability of a single gene is 50%?
+5. Is it possible to have a probability of 25% or just 50% for true-breeding depending on the number of heterozygous genes?
+6. How can we determine the probability for question D regarding true-breeding?
+7. The student is asking how to calculate the expected numbers for each phenotype using the 9:3:3:1 ratio and the total progeny.
+8. The student is inquiring how to calculate the probability of being homozygous at each gene.
+9. Can you clarify the steps taken to arrive at the probability of 1/4 for true-breeding genotypes?
+10. What is the reasoning behind concluding the probability is 1/2 for true-breeding genotypes?
+
+
+Cluster 2 (166 messages)
+--------------------------------------------------------------------------------
+1. What do you mean by 'alleles' in the context of this problem?
+2. What do you mean by that in the context of this genetics problem?
+3. What does the term 'progeny' mean in the context of genetics?
+4. What is phenotypic segregation?
+5. What does the term 'progeny' mean?
+6. The student is asking what the most likely genotype for an orange cat is, specifically inquiring about the alleles XOXo.
+7. The student is asking whether it is necessary for the traits to be homozygous dominant or homozygous recessive in order to be true-breeding.
+8. The student is asking whether the genotype AABBcc is considered true-breeding.
+9. The student is inquiring whether both AABBCC and aabbcc are true-breeding genotypes.
+10. The student is asking if the number of fully homozygous genotypes is 4.
+
+
+Cluster 3 (146 messages)
+--------------------------------------------------------------------------------
+1. Is question A referring to genotypes, which are the types of chromosomes individuals have, correct?
+2. Isn't a chromatid a single strand of a chromosome?
+3. What is the difference between diploid and haploid cells?
+4. Are there non-homologous chromosomes in gametes?
+5. What kind of chromosomes are present in gametes?
+6. So, gametes would contain haploid chromosomes, correct?
+7. What is the difference between the diploid number and the haploid number of chromosomes?
+8. In the G2 phase, is the number of chromosomes 46?
+9. Can you list out the number of homologous chromosomes, total chromosomes, genetic material, and the number of chromatids for each phase of cell division?
+10. So, is the number of chromosomes simply the count of chromosomes present, regardless of whether they are in pairs or not?
+
+
+Cluster 4 (58 messages)
+--------------------------------------------------------------------------------
+1. Does 2/4 multiplied by 4 give the correct probability?
+2. The student is providing an answer, stating that the probability is 1/4.
+3. The student is stating that the total probability is 1/2.
+4. What does the variable n represent in this probability formula?
+5. The student is asking for clarification on whether to multiply or add the probabilities for calculating the overall probability.
+6. The student is asking for clarification on the notation P(A and C) and its implications for calculating probabilities.
+7. The student is asking whether the relationship between A and C should be added or multiplied when calculating probabilities.
+8. Is the probability of solely producing aa, without producing cc, calculated to be 1/4?
+9. How should we express the probability we are attempting to calculate using probability notation?
+10. How should I approach finding the probabilities?
+
+
+Cluster 5 (143 messages)
+--------------------------------------------------------------------------------
+1. Can we represent the trait for the nose color using the letter 'N'?
+2. Would the best pairing for breeding be Holly and Tex?
+3. Would the best pair for breeding be Holly and Pex?
+4. Is it unethical to breed a father dog with his daughter?
+5. How is the pairing of Holly and Tex a better option than pairing Holly and Pex?
+6. Can I breed Holly with Rex?
+7. What do you mean by the term 'true breeding'?
+8. Is true breeding just homozygous, or does it specifically refer to homozygous dominant?
+9. What are cultivars in the context of plant breeding?
+10. Is it safe to assume that white eyes are the mutant phenotype?
+
+
+Cluster 6 (65 messages)
+--------------------------------------------------------------------------------
+1. Could you please list the chi-square values for all four groups for me?
+2. Should I refer to a table for this information, or am I expected to know it without reference?
+3. The student is asking how to calculate the chi-square value as part of their analysis.
+4. At what significance level should I evaluate the chi-squared test results?
+5. Am I correct in stating that 12.84 is the critical value I should compare with my calculated chi-square?
+6. How do I calculate the expected values based on the null hypothesis?
+7. How do I sum the values for the total chi-square?
+8. I do not know how to interpret my chi-square value.
+9. Is my answer correct based on my chi-square calculation?
+10. Is there a specific chi-square table that I should refer to for my analysis?
+
+
+Cluster 7 (135 messages)
+--------------------------------------------------------------------------------
+1. I am not sure about question A.
+2. I do not understand parts C and D; could you explain them?
+3. I cannot see the screenshot required for answering part B.
+4. Is the answer for question D one half?
+5. What can you tell me regarding part B of the question?
+6. Can I have some assistance for question 3, part a?
+7. Why is the answer for part G 64?
+8. So what is the answer to part C?
+9. So, is the answer D, B, and C?
+10. Can we move on to part C?
+
+
+Cluster 8 (40 messages)
+--------------------------------------------------------------------------------
+1. Can I construct a Punnett square to help solve the problem?
+2. What are the assumptions we make when creating a Punnett square?
+3. Could you explain where the number 16 originates in relation to the Punnett square for two traits?
+4. Could you help me understand how to set up a Punnett square to analyze this problem?
+5. Is it advisable for me to create a Punnett square to determine the genotype?
+6. Should I create a Punnett square to determine the genetic outcomes based on these traits?
+7. Is it appropriate for me to use a Punnett square to solve this problem?
+8. I am considering using a Punnett square for this calculation; is that advisable?
+9. So, do I need to use Punnett squares to determine the probabilities of being homozygous?
+10. For this part of the problem, should I be using a Punnett square?
+
+
+Cluster 9 (120 messages)
+--------------------------------------------------------------------------------
+1. The student is inquiring if the answer for part H is that the pseudoautosomal regions continue to be expressed in the other X chromosomes.
+2. The student is inquiring if the answer for part H is that the pseudoautosomal regions continue to be expressed in the other X chromosomes.
+3. If you perform a backcross of a progeny with one of the parents, do you automatically assume that it is autosomal, or do they need to specify that these traits are sex-based?
+4. Can you describe with genotype how the XY gametes are formed from the father?
+5. Are men hemizygous in general, or is that designation specifically for X-linked or sex-linked traits?
+6. Can you explain with genotype how the XY gametes are formed from the father?
+7. What is the genotype associated with Turner syndrome?
+8. Can you explain the formation of XY gametes from the father, using genotype as an example?
+9. In the initial stages of gamete formation, does the father possess only two chromosomes: X and Y?
+10. Are men hemizygous in general, or is this characteristic exclusive to X-linked or sex-linked genes?
+
+
+Cluster 10 (142 messages)
+--------------------------------------------------------------------------------
+1. What are alleles in the context of genetics?
+2. What does the term 'wild type' mean in genetics?
+3. What does the term 'nomenclature' mean in the context of genetics?
+4. How would we perform a genetic cross between the mutant and the wild type?
+5. I am not sure about how Barr bodies affect gene expression.
+6. I am not sure where to start with naming the gene locus based on the phenotypes described.
+7. Can you provide me with some guidelines for naming genes?
+8. What is mosaicism in genetics?
+9. What does the term 'hemizygous' mean in genetics?
+10. Does the nomenclature that we use for alleles matter in genetics?
+
+
+Cluster 11 (84 messages)
+--------------------------------------------------------------------------------
+1. How can I determine if the mutant phenotype is dominant or recessive?
+2. Can the phenotypic ratio be written as a ratio, or does it need to be expressed in terms of fractions?
+3. Does it matter that there are three dominant alleles and one recessive allele?
+4. Can you help me understand how to set up the equation for finding the probability of at least one dominant phenotype?
+5. What does it mean to show the dominant phenotype for all four traits?
+6. What do you mean by asking whether the mutation is dominant or recessive? Which culture led to the production of P1 and P2, and do both cultivars contain the respective variants?
+7. How can we assume that P1 is homozygous?
+8. How should I start to calculate the probability of no dominant traits?
+9. Could you clarify what the expected phenotypic ratio is when two heterozygotes for two traits are crossed?
+10. How can I determine if a mutation is dominant or recessive?
+
+
+Cluster 12 (74 messages)
+--------------------------------------------------------------------------------
+1. How do I solve part A?
+2. How do I solve part C?
+3. Where should I start with part D of the question?
+4. How should I start part A of the question?
+5. What are the steps to start part A of the question?
+6. What steps do I need to take to solve part C of the question?
+7. How can I answer that question if there are multiple options available?
+8. How should I approach problem A?
+9. I am uncertain about how to approach part A of the question.
+10. I am not sure how to approach part A of the question.
+
+
+Cluster 13 (115 messages)
+--------------------------------------------------------------------------------
+1. What is a monohybrid cross in genetics?
+2. How do I approach solving this genetics problem involving crosses?
+3. Do I need to perform a cross for each individual allele in this scenario?
+4. Do I need to cross gene A and gene C for problem C?
+5. I am confused about how to start the problem regarding the two crosses.
+6. The student is questioning whether there are indeed three loci in the first cross.
+7. The student is asking if there is an equation to find the F2 progeny for the second cross.
+8. When conducting a backcross and performing a chi-square test, does your null hypothesis assume a normal cross or an X-linked cross?
+9. What does a reciprocal cross involve or entail?
+10. By F1 hybrid, does that refer to the byproduct of crossing AABBCC and aaBBcc?
+
+
+Cluster 14 (179 messages)
+--------------------------------------------------------------------------------
+1. Would we need to use the phenotypes of the children to determine the genotypes of the parents, or is it possible to do that without information from the children?
+2. Can we use only one of the puppies to determine the parents’ genotypes, or do we need to consider all four puppies?
+3. How is the phenotypic ratio determined in the F2 generation?
+4. How do I identify the genotypes in this genetics problem?
+5. So, would the total number of possible genotypes in the F2 generation be 7?
+6. Is the cross between AABBCC and aaBBcc referring to the parental generation (F0) or the first filial generation (F1)?
+7. I am specifically confused about identifying the F1 hybrid genotypes.
+8. The student is stating that there are 9 different genotypes for the F2 generation of the first cross.
+9. The student is answering that there are 4 F2 phenotypes.
+10. The student is questioning whether there are only 9 different F2 genotypes.
+
+
+Cluster 15 (82 messages)
+--------------------------------------------------------------------------------
+1. The student is asking for clarification on what is meant by the term "number of different gametes."
+2. The student is stating that the F1 can produce four different types of gametes.
+3. Why does the equation 2^n work for determining the number of distinct gametes?
+4. What would the genotype of the gametes be if nondisjunction II occurred during the formation of the father's gametes? Would it be XX or YY?
+5. What are the different n values for various organisms?
+6. What does a gamete contain?
+7. Can you explain what a gamete contains?
+8. The student is asking for clarification on the definition of an allele and its connection to gametes.
+9. The student is seeking clarity on what combinations are being referred to in the context of gamete generation.
+10. The student is asking whether there is a specific formula that can be used to calculate the number of possible gametes.
+
+
+Cluster 16 (71 messages)
+--------------------------------------------------------------------------------
+1. What is the G2 phase?
+2. The student describes the events occurring during anaphase I and anaphase II.
+3. Is this anaphase mitosis?
+4. Are we supposed to focus on metaphase for part B of the question?
+5. Is diagram 1 in metaphase?
+6. Is this stage telophase?
+7. Are all of these diagrams either anaphase or metaphase?
+8. Is diagram 3 in metaphase?
+9. Can you re-explain the stages represented in each diagram?
+10. I am not sure if the separation shown is anaphase I or II; can you clarify?
+
+
+Cluster 17 (142 messages)
+--------------------------------------------------------------------------------
+1. Does meiosis occur before mitosis?
+2. What are somatic cells?
+3. Does mitosis produce cells with the same ploidy?
+4. What is cytokinesis?
+5. Why does anaphase also occur in meiosis?
+6. What are daughter cells?
+7. For part D, does the N value for mitosis equal one for the organism?
+8. Is the cell depicted in the image potentially showing either mitosis metaphase or meiosis metaphase II, considering that both processes involve the separation of sister chromatids at the centromere?
+9. Is the cell depicted currently undergoing mitosis?
+10. Is there no effect on independent assortment during meiosis?
+
+
+Cluster 18 (58 messages)
+--------------------------------------------------------------------------------
+1. What is Molly’s genotype regarding her traits?
+2. Since Molly is recessive for the dry nose trait, could that mean her allele is represented by a lowercase 'd'?
+3. Does the letter representing the licking trait have to be the same letter as the one representing the dry nose trait, or should it be a different letter?
+4. How do I determine whether Holly and Tex have homozygous or heterozygous dominant traits for their licking trait if the Punnett square shows both LL and Ll?
+5. Why is Molly's father Ll instead of ll?
+6. Does Holly have the genotype ddLl?
+7. Would Pex have the same phenotype or genotype as Rex since her nose is wet?
+8. Would Pex have the same genotype as Rex since she cannot lick her nose?
+9. Molly's phenotypes would be her dry nose, and Rex's phenotypes would be his wet nose, correct?
+10. So, Molly's genotype would be 'dd' and Rex's genotype would be 'Dd', correct?
+
+
+Cluster 19 (48 messages)
+--------------------------------------------------------------------------------
+1. Could you explain the purpose and function of Barr bodies in X chromosome inactivation?
+2. Please explain why some allergic reactions take multiple hours to occur while others happen instantly.
+3. I would like to know more about T cell delayed allergic reactions.
+4. Can the process of delayed-type hypersensitivity happen in less than 24 hours?
+5. Could the delayed allergic reaction occur within 2 to 3 hours?
+6. Why do some immunoglobulin E (IgE) reactions happen instantly while others take longer?
+7. Please discuss the difference between two individuals who are allergic to soy, where one develops a reaction instantly and the other develops it slowly over 4 hours.
+8. Is the observed difference due to X-inactivation?
+9. I do not know what the specific times for X-inactivation are.
+10. I do not know how X-inactivation might affect the coat pattern in tortoiseshell cats. Can you please explain it to me?
+
+
+Cluster 20 (144 messages)
+--------------------------------------------------------------------------------
+1. For question D, is the answer three-fourths?
+2. For part D of the question, what does the term 'N value' refer to?
+3. But why is the formula for combinations $2^n$? I do not understand how to explain my reasoning.
+4. The student is asking if the answer for part C is 3/4.
+5. The student is asking if the answer could be 1/4.
+6. What is the name of the value you need to exceed at p=0.05 for three degrees of freedom, and what is its numerical value?
+7. How is the answer supposed to be written? Should it be in the form of a ratio?
+8. For part B, would the proper equation be $3^n$?
+9. For part F3, would it be $4^n$?
+10. Why is it that the equation is $3^n$ then?
+
+
+Cluster 21 (160 messages)
+--------------------------------------------------------------------------------
+1. What do you mean by that?
+2. What is independent assortment?
+3. What does the term goodness of fit mean?
+4. What does the term ploidy mean?
+5. What is a tetrad?
+6. What does the term degree of freedom mean?
+7. What do the terms 'dyad' and 'monad' mean?
+8. What is a Barr body?
+9. I am confused about what the question regarding "A" is asking.
+10. What do you mean by 'unwise types'?
+
+
